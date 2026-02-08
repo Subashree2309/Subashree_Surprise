@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Be My Valentine 💖</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+            box-sizing:border-box;
+        }
+       
+        body {
+            text-align: center;
+            font-family: Calibri;
+            background-color: pink;
+            margin-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Will You Be My Valentine? 💕</h1>
+
+<button onclick="yesClick()">Yes 💖</button>
+<button onclick="moveButton()" id="noBtn">No 😢</button>
+
+<script>
+function yesClick() {
+    alert("Yayyyy 😍 I Love You!");
+}
+
+function moveButton() {
+    var btn = document.getElementById("noBtn");
+    btn.style.position = "absolute";
+    btn.disabled=true;
+    alert("No option illa 😌 Only Yes allowed 💖");
+}
+</script>
+
+</body>
+</html>
